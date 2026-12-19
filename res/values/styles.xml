@@ -263,13 +263,19 @@
 
     <style name="EmergencyDialerTheme" parent="@android:style/Theme.Material.NoActionBar">
         <item name="android:forceDarkAllowed">true</item>
-        <item name="android:colorPrimaryDark">?android:attr/colorPrimary</item>
+        <item name="android:windowBackground">#0E0D1C</item>
+        <item name="android:colorBackground">#0E0D1C</item>
+        <item name="android:colorPrimary">#5E86E5</item>
+        <item name="android:colorPrimaryDark">#0E0D1C</item>
+        <item name="android:colorAccent">#5E86E5</item>
+        <item name="android:textColorPrimary">#EEF0FF</item>
+        <item name="android:textColorSecondary">#A6ACC8</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
-        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowShowWallpaper">false</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:homeAsUpIndicator">@drawable/ic_back_arrow</item>
-        <item name="emergencyButtonBackgroundColor">#10ffffff</item>
+        <item name="emergencyButtonBackgroundColor">#201F3B</item>
         <item name="dialpadTheme">@style/Dialpad_DarkTransparent.Emergency</item>
     </style>
 
